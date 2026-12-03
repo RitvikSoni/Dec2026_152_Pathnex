@@ -1,0 +1,4 @@
+2 hour setup ec2 
+1hour coding 
+1 hour linux
+30 mins ip - address, web URL topic
